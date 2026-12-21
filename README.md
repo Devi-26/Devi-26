@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Devi Pravalika 👋
 
-<!--
-**Devi-26/Devi-26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MCA Graduate | Aspiring Data Engineer
 
-Here are some ideas to get you started:
+- 🌱 Learning SQL, MySQL and Python
+- 💻 Interested in Data Engineering and databases
+- 📂 Working on Python and data-related projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+SQL | MySQL | Python | Flask
+
+### Projects
+- Flask Registration Application
+- Crop Price Prediction
